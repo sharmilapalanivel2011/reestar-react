@@ -1,0 +1,16 @@
+{
+  "files": {
+    "main.css": "/reestar-react/static/css/main.96d3d74a.css",
+    "main.js": "/reestar-react/static/js/main.1475b8f5.js",
+    "static/media/chicken briyani.jpg": "/reestar-react/static/media/chicken briyani.cce167c5031f68e43322.jpg",
+    "static/media/chilly chicken gravy.jpg": "/reestar-react/static/media/chilly chicken gravy.524d9fc8e82253101497.jpg",
+    "static/media/tandoori.jpg": "/reestar-react/static/media/tandoori.17ee94b288cf31de5a88.jpg",
+    "index.html": "/reestar-react/index.html",
+    "main.96d3d74a.css.map": "/reestar-react/static/css/main.96d3d74a.css.map",
+    "main.1475b8f5.js.map": "/reestar-react/static/js/main.1475b8f5.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.96d3d74a.css",
+    "static/js/main.1475b8f5.js"
+  ]
+}
